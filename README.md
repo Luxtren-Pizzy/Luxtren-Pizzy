@@ -175,17 +175,7 @@ A smart cattle farm management system designed to help digitize livestock operat
 
 <div align="center">
 
-## `07 / CONTRIBUTION ACTIVITY`
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luxtren-Pizzy&bg_color=050816&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true&area_color=101B40&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-## `08 / CURRENTLY FOCUSED ON`
+## `07 / CURRENTLY FOCUSED ON`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&height=40&lines=Building+Full+Stack+Applications;Improving+Software+Engineering+Skills;Developing+with+Flutter+and+Firebase;Exploring+Roblox+Game+Development;Growing+Luxtren+Studio;Exploring+Artificial+Intelligence" />
 
@@ -195,31 +185,34 @@ A smart cattle farm management system designed to help digitize livestock operat
 
 <div align="center">
 
-## `09 / CONNECT WITH ME`
+
+## `08 / CONNECT WITH ME`
 
 <a href="https://github.com/Luxtren-Pizzy">
 <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00D9FF" />
 </a>
 
-<!-- Replace the placeholder links below with your real profiles. -->
+<!-- Replace the placeholder links with your real profiles. -->
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+<a href="https://youtube.com/@luxtrenstudio">
+<img src="https://img.shields.io/badge/YOUTUBE-000000?style=for-the-badge&logo=youtube&logoColor=FF0000" />
 </a>
 
-<a href="https://instagram.com/YOUR-INSTAGRAM">
+<a href="https://discord.gg/myFZ8NwyC6">
+<img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=5865F2" />
+</a>
+
+<a href="https://instagram.com/pizzykzl">
 <img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=8B5CF6" />
 </a>
 
-<a href="mailto:YOUR-EMAIL@example.com">
+<a href="mailto:pijitripatriot@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
 </a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:32145A,50:101B40,100:050816" width="100%" />
-
-### `DESIGNED IN THE DARK. BUILT FOR THE FUTURE.`
 
 <sub>© 2026 Luxtren-Pizzy | Powered by Luxtren Studio</sub>
 
