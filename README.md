@@ -1,27 +1,165 @@
-# 💫 About Me:
-Hi, I'm Pizzy<br>I am a developer passionate about building clean, scalable, and efficient solutions. I enjoy exploring new technologies, writing maintainable code, and continuously improving my skills through real projects.<br><br>What I Do<br>Build and maintain software projects<br>Scripting and game mechanics, especially in Roblox Lua<br>Design UI/UX concepts and interactive systems<br>Automate workflows and create useful tools<br><br>Tech Stack<br>Languages: Lua, JavaScript, Python, TypeScript<br>Tools/Engines: Roblox Studio, Figma, Git, VS Code<br>Focus Areas: Game development, UI/UX, systems programming<br><br>Currently Learning<br>Advanced Lua patterns and object-oriented programming<br>Node.js backend development<br>Design systems and improved UX workflows<br><br>Open for Collaboration<br>I am always open to collaborating on game systems, scripting, or interesting open-source projects. Feel free to reach out.
+# `LUXTREN-PIZZY`
 
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/myFZ8NwyC6) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/pizzygenz/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@https://www.tiktok.com/@mazpizzy) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@pizzy27?si=qfeVFNM0nDUwORtd) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pijitripatriot@gmail.com) 
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=LUXTREN-PIZZY&fontSize=65&fontColor=ffffff&stroke=4169E1&strokeWidth=2&animation=fadeIn&color=0:050816,50:101B40,100:32145A" width="100%" />
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Luxtren-Pizzy&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Luxtren-Pizzy&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Luxtren-Pizzy&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&repeat=true&width=700&height=55&lines=FULL+STACK+DEVELOPER;MOBILE+APPLICATION+DEVELOPER;FLUTTER+%7C+FIREBASE+%7C+PYTHON;BUILDING+THE+FUTURE+WITH+CODE" />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Luxtren-Pizzy&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="https://github.com/Luxtren-Pizzy">
+<img src="https://img.shields.io/badge/GITHUB-LUXTREN--PIZZY-101B40?style=for-the-badge&logo=github&logoColor=00D9FF" />
+</a>
+<img src="https://img.shields.io/badge/STATUS-CODING-101B40?style=for-the-badge&logo=visualstudiocode&logoColor=00D9FF" />
+<img src="https://komarev.com/ghpvc/?username=Luxtren-Pizzy&style=for-the-badge&color=101B40&label=VISITORS" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Luxtren-Pizzy&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Luxtren-Pizzy&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+### `01 / WHO AM I`
+
+**Full Stack Developer | Software Enthusiast**
+
+I build digital experiences through clean code, creative thinking, and modern technologies.
+
+Currently exploring the intersection of mobile development, web technologies, backend systems, and artificial intelligence.
+
+</div>
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Luxtren-Pizzy"
+        self.role = "Full Stack Developer"
+        self.languages = ["Dart", "Python", "JavaScript"]
+        self.focus = ["Mobile", "Web", "Backend", "AI"]
+        self.tools = ["Flutter", "Firebase", "Git"]
+
+    def say_hi(self):
+        return "Let's build something extraordinary."
+
+me = Developer()
+print(me.say_hi())
+```
+
+---
+
+<div align="center">
+
+### `02 / TECHNOLOGY STACK`
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,python,html,css,js,git,github,vscode&perline=5&theme=dark" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `03 / FEATURED PROJECT`
+
+</div>
+
+<table>
+<tr>
+<td width="100%">
+
+### MOOFARM
+
+<img src="https://img.shields.io/badge/PROJECT-SMART%20AGRICULTURE-00D9FF?style=flat-square" />
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-8B5CF6?style=flat-square" />
+
+A smart cattle farm management system designed to modernize livestock management through digital technology.
+
+**Core Modules**
+
+- Role-based authentication and authorization.
+- Livestock and cattle management.
+- Farm monitoring dashboard.
+- Firebase Authentication and Cloud Firestore.
+- Android mobile application.
+- Web-based management dashboard.
+- AI-based cattle condition analysis research.
+
+**Built With**
+
+`Flutter` `Dart` `Firebase` `Python`
+
+[View Project Repository](https://github.com/Luxtren-Pizzy)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `04 / GITHUB PERFORMANCE`
+
+<a href="https://github.com/Luxtren-Pizzy">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Luxtren-Pizzy&show_icons=true&count_private=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&ring_color=00D9FF" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luxtren-Pizzy&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=C9D1D9" />
+
+</a>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Luxtren-Pizzy&hide_border=true&background=050816&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `05 / CONTRIBUTION GRAPH`
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luxtren-Pizzy&bg_color=050816&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true&area_color=101B40&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `06 / CURRENT FOCUS`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&height=40&lines=Developing+with+Flutter;Building+with+Firebase;Exploring+Artificial+Intelligence;Learning+Modern+Web+Technologies;Creating+Real+World+Applications" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `07 / CONNECT WITH ME`
+
+<a href="https://github.com/Luxtren-Pizzy">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00D9FF" />
+</a>
+<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+</a>
+<a href="https://instagram.com/YOUR-INSTAGRAM">
+<img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=8B5CF6" />
+</a>
+<a href="mailto:YOUR-EMAIL@example.com">
+<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:32145A,50:101B40,100:050816" width="100%" />
+
+**`DESIGNED IN THE DARK. BUILT FOR THE FUTURE.`**
+
+<sub>© 2026 Luxtren-Pizzy | All rights reserved.</sub>
+
+</div>
